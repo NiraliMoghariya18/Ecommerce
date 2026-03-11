@@ -1,0 +1,1320 @@
+[
+    {
+      "id": 1,
+      "title": "Gaming Beast 17 ",
+      "description": "High performance laptop suitable for work and gaming. High performance laptop suitable for work and gaming. High performance laptop suitable for work and gaming. High performance laptop suitable for work and gaming.",
+      "price": 1522,
+      "star": 2,
+      "stock": 46,
+      "discountPercentage": 11,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Galaxy X Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 977,
+      "star": 4.2,
+      "stock": 21,
+      "discountPercentage": 3,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 29,
+      "star": 4.4,
+      "stock": 131,
+      "discountPercentage": 2,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 70,
+      "star": 3.4,
+      "stock": 8,
+      "discountPercentage": 11,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "UltraBook 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1243,
+      "star": 3.8,
+      "stock": 90,
+      "discountPercentage": 12,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "SmartOne Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 974,
+      "star": 4.9,
+      "stock": 42,
+      "discountPercentage": 30,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Casual Hoodie",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 116,
+      "star": 3.6,
+      "stock": 31,
+      "discountPercentage": 12,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Urban Sling",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 118,
+      "star": 4.6,
+      "stock": 22,
+      "discountPercentage": 18,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "ProBook 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1418,
+      "star": 4.1,
+      "stock": 144,
+      "discountPercentage": 22,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "PixelPro Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 960,
+      "star": 4.1,
+      "stock": 120,
+      "discountPercentage": 30,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Casual Hoodie",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 100,
+      "star": 4.4,
+      "stock": 77,
+      "discountPercentage": 19,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Office Laptop Bag",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 56,
+      "star": 4.5,
+      "stock": 43,
+      "discountPercentage": 10,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "ZenTech 15",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1441,
+      "star": 4.0,
+      "stock": 9,
+      "discountPercentage": 12,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "PixelPro Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 999,
+      "star": 3.7,
+      "stock": 36,
+      "discountPercentage": 12,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Cotton T-Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 31,
+      "star": 4.0,
+      "stock": 10,
+      "discountPercentage": 19,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 53,
+      "star": 4.3,
+      "stock": 115,
+      "discountPercentage": 12,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "ZenTech 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1430,
+      "star": 3.9,
+      "stock": 22,
+      "discountPercentage": 12,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "PixelPro Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1051,
+      "star": 3.8,
+      "stock": 30,
+      "discountPercentage": 17,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 141,
+      "star": 4.9,
+      "stock": 75,
+      "discountPercentage": 4,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 161,
+      "star": 3.5,
+      "stock": 117,
+      "discountPercentage": 19,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "NoteMaster 15",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1431,
+      "star": 4.1,
+      "stock": 99,
+      "discountPercentage": 5,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "iSmart Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1010,
+      "star": 4.8,
+      "stock": 64,
+      "discountPercentage": 20,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Denim Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 94,
+      "star": 4.3,
+      "stock": 59,
+      "discountPercentage": 15,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Travel Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 32,
+      "star": 3.8,
+      "stock": 12,
+      "discountPercentage": 3,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "ProBook 15",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1673,
+      "star": 3.8,
+      "stock": 92,
+      "discountPercentage": 8,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "PixelPro Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 915,
+      "star": 4.9,
+      "stock": 109,
+      "discountPercentage": 19,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Cotton T-Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 133,
+      "star": 3.5,
+      "stock": 143,
+      "discountPercentage": 24,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Travel Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 195,
+      "star": 4.1,
+      "stock": 15,
+      "discountPercentage": 13,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "ProBook 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 979,
+      "star": 4.3,
+      "stock": 129,
+      "discountPercentage": 26,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "SmartOne Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 891,
+      "star": 4.3,
+      "stock": 22,
+      "discountPercentage": 3,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 67,
+      "star": 3.8,
+      "stock": 63,
+      "discountPercentage": 30,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Travel Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 133,
+      "star": 4.5,
+      "stock": 96,
+      "discountPercentage": 7,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "ProBook 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1855,
+      "star": 4.2,
+      "stock": 85,
+      "discountPercentage": 27,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "SmartOne Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1033,
+      "star": 4.6,
+      "stock": 2,
+      "discountPercentage": 20,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 111,
+      "star": 3.5,
+      "stock": 57,
+      "discountPercentage": 1,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 103,
+      "star": 4.1,
+      "stock": 129,
+      "discountPercentage": 19,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "UltraBook 13",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1848,
+      "star": 4.6,
+      "stock": 72,
+      "discountPercentage": 20,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "NovaMax Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 746,
+      "star": 4.5,
+      "stock": 24,
+      "discountPercentage": 13,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 73,
+      "star": 3.8,
+      "stock": 24,
+      "discountPercentage": 16,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Office Laptop Bag",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 95,
+      "star": 3.9,
+      "stock": 110,
+      "discountPercentage": 9,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "ProBook 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1234,
+      "star": 4.0,
+      "stock": 110,
+      "discountPercentage": 13,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "PixelPro Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 845,
+      "star": 4.9,
+      "stock": 29,
+      "discountPercentage": 8,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Denim Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 51,
+      "star": 4.8,
+      "stock": 139,
+      "discountPercentage": 2,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Mini Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 37,
+      "star": 4.9,
+      "stock": 79,
+      "discountPercentage": 24,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Gaming Beast 17",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1903,
+      "star": 4.4,
+      "stock": 69,
+      "discountPercentage": 24,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 46,
+      "title": "PixelPro Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 884,
+      "star": 4.8,
+      "stock": 82,
+      "discountPercentage": 22,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Cotton T-Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 53,
+      "star": 3.6,
+      "stock": 6,
+      "discountPercentage": 5,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Travel Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 107,
+      "star": 3.8,
+      "stock": 89,
+      "discountPercentage": 20,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 49,
+      "title": "ProBook 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1579,
+      "star": 3.6,
+      "stock": 83,
+      "discountPercentage": 4,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 50,
+      "title": "NovaMax Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 981,
+      "star": 3.7,
+      "stock": 12,
+      "discountPercentage": 18,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 64,
+      "star": 4.0,
+      "stock": 108,
+      "discountPercentage": 24,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Office Laptop Bag",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 194,
+      "star": 3.5,
+      "stock": 148,
+      "discountPercentage": 26,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Gaming Beast 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 804,
+      "star": 3.6,
+      "stock": 47,
+      "discountPercentage": 10,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 54,
+      "title": "SmartOne Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 475,
+      "star": 3.6,
+      "stock": 109,
+      "discountPercentage": 7,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 37,
+      "star": 4.8,
+      "stock": 72,
+      "discountPercentage": 17,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 64,
+      "star": 4.6,
+      "stock": 147,
+      "discountPercentage": 15,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Gaming Beast 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1941,
+      "star": 4.4,
+      "stock": 125,
+      "discountPercentage": 11,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 58,
+      "title": "PixelPro Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 757,
+      "star": 4.8,
+      "stock": 121,
+      "discountPercentage": 16,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Cotton T-Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 133,
+      "star": 4.3,
+      "stock": 78,
+      "discountPercentage": 8,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Urban Sling",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 89,
+      "star": 3.8,
+      "stock": 116,
+      "discountPercentage": 14,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 61,
+      "title": "NoteMaster 17",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1685,
+      "star": 4.5,
+      "stock": 121,
+      "discountPercentage": 12,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Galaxy X Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1020,
+      "star": 4.8,
+      "stock": 77,
+      "discountPercentage": 24,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Denim Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 99,
+      "star": 4.5,
+      "stock": 96,
+      "discountPercentage": 18,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Urban Sling",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 108,
+      "star": 4.5,
+      "stock": 128,
+      "discountPercentage": 29,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 65,
+      "title": "NoteMaster 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1751,
+      "star": 5.0,
+      "stock": 143,
+      "discountPercentage": 17,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 66,
+      "title": "SmartOne Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1128,
+      "star": 4.3,
+      "stock": 117,
+      "discountPercentage": 30,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 102,
+      "star": 3.9,
+      "stock": 40,
+      "discountPercentage": 7,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Mini Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 140,
+      "star": 4.8,
+      "stock": 44,
+      "discountPercentage": 18,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Gaming Beast 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1042,
+      "star": 3.5,
+      "stock": 52,
+      "discountPercentage": 29,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 70,
+      "title": "SmartOne Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 852,
+      "star": 4.5,
+      "stock": 94,
+      "discountPercentage": 18,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 36,
+      "star": 4.4,
+      "stock": 35,
+      "discountPercentage": 23,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 147,
+      "star": 3.8,
+      "stock": 27,
+      "discountPercentage": 25,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Gaming Beast 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1889,
+      "star": 4.1,
+      "stock": 121,
+      "discountPercentage": 20,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 74,
+      "title": "iSmart Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 771,
+      "star": 4.7,
+      "stock": 0,
+      "discountPercentage": 29,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Denim Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 38,
+      "star": 4.2,
+      "stock": 148,
+      "discountPercentage": 4,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Sport Duffel",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 167,
+      "star": 3.8,
+      "stock": 55,
+      "discountPercentage": 20,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 77,
+      "title": "UltraBook 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1058,
+      "star": 4.6,
+      "stock": 85,
+      "discountPercentage": 27,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 78,
+      "title": "NovaMax Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1028,
+      "star": 5.0,
+      "stock": 128,
+      "discountPercentage": 23,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Casual Hoodie",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 105,
+      "star": 3.8,
+      "stock": 83,
+      "discountPercentage": 16,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Office Laptop Bag",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 159,
+      "star": 3.6,
+      "stock": 108,
+      "discountPercentage": 15,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 81,
+      "title": "ZenTech 17",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1490,
+      "star": 5.0,
+      "stock": 134,
+      "discountPercentage": 6,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 82,
+      "title": "PixelPro Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 1089,
+      "star": 4.6,
+      "stock": 63,
+      "discountPercentage": 11,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 91,
+      "star": 4.4,
+      "stock": 34,
+      "discountPercentage": 15,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Office Laptop Bag",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 45,
+      "star": 4.1,
+      "stock": 52,
+      "discountPercentage": 28,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 85,
+      "title": "UltraBook 14",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 801,
+      "star": 4.1,
+      "stock": 83,
+      "discountPercentage": 9,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Galaxy X Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 495,
+      "star": 4.8,
+      "stock": 106,
+      "discountPercentage": 7,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 93,
+      "star": 4.6,
+      "stock": 26,
+      "discountPercentage": 7,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Travel Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 136,
+      "star": 3.8,
+      "stock": 63,
+      "discountPercentage": 0,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Gaming Beast 13",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 963,
+      "star": 4.2,
+      "stock": 108,
+      "discountPercentage": 17,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 90,
+      "title": "SmartOne Pro",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 546,
+      "star": 3.6,
+      "stock": 128,
+      "discountPercentage": 21,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Summer Jacket",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 33,
+      "star": 4.6,
+      "stock": 75,
+      "discountPercentage": 17,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Urban Sling",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 80,
+      "star": 4.6,
+      "stock": 148,
+      "discountPercentage": 22,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 93,
+      "title": "UltraBook 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1909,
+      "star": 4.8,
+      "stock": 97,
+      "discountPercentage": 13,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+      ]
+    },
+    {
+      "id": 94,
+      "title": "PixelPro Max",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 700,
+      "star": 3.6,
+      "stock": 68,
+      "discountPercentage": 17,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Cotton T-Shirt",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 22,
+      "star": 4.2,
+      "stock": 44,
+      "discountPercentage": 20,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Mini Backpack",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 138,
+      "star": 4.6,
+      "stock": 134,
+      "discountPercentage": 6,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    },
+    {
+      "id": 97,
+      "title": "UltraBook 16",
+      "description": "High performance laptop suitable for work and gaming.",
+      "price": 1966,
+      "star": 3.8,
+      "stock": 96,
+      "discountPercentage": 7,
+      "category": "Laptop",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+      ]
+    },
+    {
+      "id": 98,
+      "title": "iSmart Plus",
+      "description": "Latest generation smartphone with advanced camera system.",
+      "price": 419,
+      "star": 4.7,
+      "stock": 130,
+      "discountPercentage": 3,
+      "category": "Phone",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Slim Jeans",
+      "description": "Comfortable and stylish clothing for everyday wear.",
+      "price": 79,
+      "star": 3.8,
+      "stock": 104,
+      "discountPercentage": 30,
+      "category": "Clothes",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Urban Sling",
+      "description": "Durable and spacious bag for travel and daily use.",
+      "price": 115,
+      "star": 4.2,
+      "stock": 113,
+      "discountPercentage": 17,
+      "category": "Bag",
+      "images": [
+        "https://images.unsplash.com/photo-1509762774605-f07235a08f1f"
+      ]
+    }
+  ]
+
